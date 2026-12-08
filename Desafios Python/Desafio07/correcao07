@@ -1,0 +1,14 @@
+# Desafio 07 – Soma dos números
+# Problema: O programa deve somar todos os números de uma lista.
+
+numeros = [10, 20, 30, 40, 50]
+total = 0
+
+for numero in numeros:
+    total += numero
+
+print("Total:", total)
+
+# - Pergunta: Por que o resultado não corresponde à soma de todos os elementos?
+
+# - Porque a linha total = numero troca o valor do total a cada volta do for, em vez de acumular.
