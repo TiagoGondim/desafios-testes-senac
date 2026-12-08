@@ -1,0 +1,10 @@
+# Cenario02 – números repetidos
+numeros = [5, 5, 5, 5]
+total = 0
+
+for numero in numeros:
+    total += numero
+
+print("Total:", total)
+
+# - Resposta: Nesse código é somado números repetidos, que da um Total: 20

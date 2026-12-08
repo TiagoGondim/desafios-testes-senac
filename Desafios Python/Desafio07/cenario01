@@ -1,0 +1,10 @@
+
+numeros = [-5, 10, -3, 8]
+total = 0
+
+for numero in numeros:
+    total += numero
+
+print("Total:", total)
+
+# - Resposta: A soma acontece com números positivos e negativos também, resultando no Total: 10

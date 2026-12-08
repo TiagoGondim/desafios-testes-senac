@@ -1,0 +1,10 @@
+# Cenario03 – lista vazia
+numeros = []
+total = 0
+
+for numero in numeros:
+    total += numero
+
+print("Total:", total)
+
+# Resposta: É uma lista vazia onde o Total: 0 (o laço não roda e o total continua em 0)
