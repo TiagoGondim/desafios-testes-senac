@@ -1,0 +1,7 @@
+function converterTemperatura(celsius) {
+    return celsius * 9 / 5 + 32;
+}
+
+console.log(converterTemperatura(100));
+
+// Esperado: 212
